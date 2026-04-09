@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+
+    android:background="#098"
+    tools:context=".OurServicesActivity">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Our services "
+            android:textColor="#fff"
+            android:textSize="30sp"
+            android:textAlignment="center"
+            android:layout_marginTop="30dp"
+            android:textStyle="bold"
+            android:id="@+id/servicesHeadline"
+            />
+
+        <EditText
+            android:id="@+id/edittext"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:pointerIcon="all_scroll"
+            android:text="You can type here..."
+            android:textColor="#fff"
+            android:textSize="20sp" />
+
+        <Button
+            android:id="@+id/gamebtn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Play game "
+            android:textSize="20sp"
+            android:textColor="#fff"
+            android:layout_gravity="center_horizontal"
+            android:backgroundTint="#231"/>
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            >
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text=""
+                android:textSize="24dp"
+                android:layout_margin="30dp"
+                android:id="@+id/gametext"
+                android:textColor="#fff"/>
+
+        </HorizontalScrollView>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Do not click me "
+            android:textSize="30sp"
+            android:textColor="#fff"
+            android:layout_gravity="center"
+            android:padding="10dp"
+            android:id="@+id/pranktext"
+
+            />
+
+
+    </LinearLayout>
+
+</ScrollView>
